@@ -9,6 +9,7 @@ public class PlayerInput : MonoBehaviour
 
     public float movev { get; private set; }
     public float moveh { get; private set; }
+    public float rotate { get; private set; }
     public bool fire { get; private set; }
 
     private void Update()
@@ -21,5 +22,7 @@ public class PlayerInput : MonoBehaviour
         moveh = Input.GetAxis(moveHo);
         fire = Input.GetButton(fireButton);
     }
+
+
 
 }
