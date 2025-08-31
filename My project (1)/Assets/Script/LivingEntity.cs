@@ -25,7 +25,7 @@ public class LivingEntity : MonoBehaviour, IDamageable
         }
     }
 
-    public virtual void Die()
+    protected virtual void Die()
     {
         if(onDeath != null)
         {

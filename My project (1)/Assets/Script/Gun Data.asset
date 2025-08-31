@@ -13,5 +13,5 @@ MonoBehaviour:
   m_Name: Gun Data
   m_EditorClassIdentifier: 
   shotClip: {fileID: 8300000, guid: fa7f046ce321d4021b5e753bf1152916, type: 3}
-  damage: 25
-  timeBetFire: 0.12
+  damage: 5
+  timeBetFire: 5
